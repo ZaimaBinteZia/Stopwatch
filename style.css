@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #50e661, #45d8a5);
+    display: felx;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.stopwatch-conatiner {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.time-display {
+    font-size: 4em;
+    font-weight: bold;
+    margin: 20px 0;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(27, 132, 13, 0.93);
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: 2px solid #c9c7c7;
+    box-shadow: 1px 1px 1px #12121250;
+    border-radius: 10px;
+    font-size: 1.2em;
+    cursor: pointer;
+    color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+.start {
+    background-color: #2006e7;
+}
+
+.start:hover {
+    background-color: #2006e7a6;
+}
+
+.pause {
+    background-color: #e1db1d;
+}
+
+.pause:hover {
+    background-color: #e1da1dbe;
+}
+
+.reset {
+    background-color: #e14e1d;
+}
+
+.reset:hover {
+    background-color: #e14e1dc6;
+}
